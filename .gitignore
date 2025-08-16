@@ -1,0 +1,13 @@
+# dependencies
+node_modules
+dist
+
+# database
+*.db
+
+# env files
+.env
+
+# system files
+.DS_Store
+.vscode
